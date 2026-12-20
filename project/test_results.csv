@@ -1,0 +1,43 @@
+request_id,request_date,cash_balance,inventory_value,response
+1,2025-04-01,45124.7,4875.3,"Thank you for your order! For the ceremony, we have prepared a quote for the following paper supplies: 200 sheets of A4 glossy paper at $0.20 each, 100 sheets of heavy cardstock (white) at $0.15 each, and 100 sheets of colored paper (assorted colors) at $0.10 each. The total for these items comes to $65.00. 
+
+To assist you with your budget, we've applied a friendly rounding approach. This means your final total will be $60.00, as we round down to the nearest ten-dollar amount. Your supplies will be delivered by April 15, 2025. Thank you for your trust in us for this order."
+2,2025-04-03,45124.7,4875.3,Order can not be fulfilled: We do not sell the items being requested. Have a nice day!
+3,2025-04-04,45124.7,4875.3,Order can not be fulfilled: We do not sell the items being requested. Have a nice day!
+4,2025-04-05,45183.6,4816.4,"Thank you for your request! We have calculated the costs for your order of 500 sheets of high-quality, recycled cardstock at $0.15 each, totaling $75.00. Additionally, the order includes 250 sheets of A4 size printer paper at $0.05 each, totaling $12.50. This brings the original quote amount to $87.50 for your supplies needed for the reception on April 15, 2025. 
+
+Please let me know if you have any questions or if you'd like to proceed with this order."
+5,2025-04-05,45233.6,4766.4,"Thank you for your order! For your upcoming party, I have prepared a quote for 500 sheets of 8.5""x11"" colored paper at $0.10 each, 300 sheets of cardstock in various colors at $0.15 each, and 200 rolls of decorative adhesive tape (washi tape) at $0.20 each. The total original quote amount comes to $135.00. 
+
+I’m happy to confirm that your supplies will be delivered by April 15, 2025. If you have any further questions or need adjustments, feel free to reach out!"
+6,2025-04-06,45233.6,4766.4,Order can not be fulfilled: We do not sell the items being requested. Have a nice day!
+7,2025-04-07,45581.6,4418.400000000001,"Thank you for your order! For your upcoming exhibition, we've calculated the costs for the items you requested. Here’s the breakdown:
+
+- Glossy paper: 500 sheets at $0.20 each
+- Matte paper: 1000 sheets at $0.18 each
+- Large poster paper (24x36 inches): 300 sheets at $1.00 each
+- Cardstock: 200 sheets at $0.15 each
+
+The original quote amount totals to $610.00. We are pleased to confirm that your supplies will be delivered by April 15, 2025. We appreciate your order and look forward to assisting you further!"
+8,2025-04-07,45586.1,4413.900000000001,"Thank you for your order! We have prepared a quote for your large order of paper supplies for the upcoming ceremony. The details are as follows:
+
+- 500 sheets of A4 glossy paper at $0.20 each
+- 1000 sheets of A4 matte paper at $0.18 each
+- 2000 sheets of A5 colored paper at $0.10 each
+- 3000 sheets of A4 recycled paper at $0.08 each
+
+The total original quote amount is $720.00. Your order is scheduled for delivery by April 15, 2025. We appreciate your business and are excited to help you with your event!"
+9,2025-04-07,45586.1,4413.900000000001,"Sorry, we could not fulfill your order by the requested delivery date. Have a great day!"
+13,2025-04-08,45586.1,4413.900000000001,"Sorry, we could not fulfill your order by the requested delivery date. Have a great day!"
+12,2025-04-08,45586.1,4413.900000000001,"Thank you for your order request! For your upcoming party, I've calculated the costs for your supplies as follows: 200 sheets of colorful cardstock at $0.15 each totals $30.00, 500 sheets of standard copy paper at $0.04 each totals $20.00, and 100 paper napkins at $0.02 each totals $2.00. This brings your original quote amount to $52.00. I'm happy to confirm that we will have everything delivered to you by April 15, 2025. 
+
+Let me know if you have any further questions or need additional supplies!"
+10,2025-04-08,45586.1,4413.900000000001,"Thank you for your order! For your upcoming show, we have estimated the costs for 500 sheets of glossy paper at $0.20 each and 300 sheets of cardstock at $0.15 each. The total original quote amount comes to $145.00. Your supplies will be delivered by April 15, 2025. If you have any further questions or need adjustments, feel free to reach out!"
+11,2025-04-08,45586.1,4413.900000000001,"Thank you for your order! For your upcoming exhibition, we've prepared the quote for 500 sheets of A3 glossy paper and 300 sheets of A4 matte paper. The unit prices are $0.20 for the A3 glossy paper and $0.18 for the A4 matte paper. The total original quote amount comes to $154.0. Your supplies will be ready for delivery by April 15, 2025. If you have any further questions or need adjustments, please let us know!"
+14,2025-04-09,45586.1,4413.900000000001,"Sorry, we could not fulfill your order by the requested delivery date. Have a great day!"
+15,2025-04-12,45586.1,4413.900000000001,Order can not be fulfilled: We do not sell the items being requested. Have a nice day!
+16,2025-04-13,45586.1,4413.900000000001,Order can not be fulfilled: We do not sell the items being requested. Have a nice day!
+17,2025-04-14,45856.1,4263.900000000001,"Sorry, we could not fulfill your order by the requested delivery date. Have a great day!"
+18,2025-04-14,45856.1,4263.900000000001,"Sorry, we could not fulfill your order by the requested delivery date. Have a great day!"
+19,2025-04-15,45856.1,4263.900000000001,"Sorry, we could not fulfill your order by the requested delivery date. Have a great day!"
+20,2025-04-17,45856.1,4263.900000000001,Order can not be fulfilled: We do not sell the items being requested. Have a nice day!
